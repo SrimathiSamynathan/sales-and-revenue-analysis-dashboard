@@ -188,4 +188,4 @@ st.download_button(
 
 # Footer
 st.markdown("---")
-st.markdown("<p style='text-align:center; color:#aaaaaa;'>Built with ❤️ using Streamlit | Sales & Revenue Dashboard</p>", unsafe_allow_html=True)
+st.markdown("<p style='text-align:center; color:#aaaaaa;'>Built with Streamlit | Sales & Revenue Dashboard</p>", unsafe_allow_html=True)
