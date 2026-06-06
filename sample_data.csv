@@ -1,0 +1,17 @@
+Date,Product,Category,Region,Units_Sold,Revenue
+2024-01-05,Laptop,Electronics,North,10,75000
+2024-01-10,Phone,Electronics,South,25,62500
+2024-01-15,Desk Chair,Furniture,East,15,22500
+2024-01-20,Notebook,Stationery,West,100,5000
+2024-02-03,Laptop,Electronics,South,8,60000
+2024-02-10,Phone,Electronics,North,30,75000
+2024-02-14,Desk Chair,Furniture,West,20,30000
+2024-02-20,Pen Set,Stationery,East,200,4000
+2024-03-05,Laptop,Electronics,East,12,90000
+2024-03-12,Phone,Electronics,West,40,100000
+2024-03-18,Bookshelf,Furniture,North,10,15000
+2024-03-25,Notebook,Stationery,South,150,7500
+2024-04-02,Laptop,Electronics,West,9,67500
+2024-04-08,Phone,Electronics,East,35,87500
+2024-04-15,Desk Chair,Furniture,South,18,27000
+2024-04-22,Pen Set,Stationery,North,250,5000
